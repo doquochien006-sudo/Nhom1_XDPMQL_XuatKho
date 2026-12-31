@@ -1,0 +1,5 @@
+C:\Nhom1_QLXuatKho\Nhom1_QLXuatKho\Nhom1_QLXuatKho.DTO\bin\Debug\Nhom1_QLXuatKho.DTO.dll
+C:\Nhom1_QLXuatKho\Nhom1_QLXuatKho\Nhom1_QLXuatKho.DTO\bin\Debug\Nhom1_QLXuatKho.DTO.pdb
+C:\Nhom1_QLXuatKho\Nhom1_QLXuatKho\Nhom1_QLXuatKho.DTO\obj\Debug\Nhom1_QLXuatKho.DTO.csprojResolveAssemblyReference.cache
+C:\Nhom1_QLXuatKho\Nhom1_QLXuatKho\Nhom1_QLXuatKho.DTO\obj\Debug\Nhom1_QLXuatKho.DTO.dll
+C:\Nhom1_QLXuatKho\Nhom1_QLXuatKho\Nhom1_QLXuatKho.DTO\obj\Debug\Nhom1_QLXuatKho.DTO.pdb
